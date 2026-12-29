@@ -1,0 +1,19 @@
+{
+  "name": "AUV-ZHCET",
+  "fullName": "MTS AUV-ZHCET",
+  "url": "https://auv-zhcet.vercel.app",
+  "description": "The underwater robotics club of Zakir Husain College of Engineering and Technology, Aligarh Muslim University.",
+  "email": "auvzhcet@zhcet.ac.in",
+  "address": ["AUV Club, MB-G23", "Main Building, ZHCET", "Aligarh Muslim University", "Aligarh 202002, India"],
+  "map": "https://maps.app.goo.gl/ZzqtV6rzk7LdxfG39",
+  "social": [
+    { "name": "Instagram", "url": "https://www.instagram.com/mts_auv_zhcet/" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/company/auv-zhcet/" },
+    { "name": "YouTube", "url": "https://www.youtube.com/@mtsauvzhcet7066" },
+    { "name": "GitHub", "url": "https://github.com/auvzhcet" }
+  ],
+
+  "_help": "The two switches below are the ones you will change most. Set open to true and the form on this site starts taking entries. To use another form instead, such as a Google Form, paste its link into form. The home, challenge and join pages all update.",
+  "applications": { "open": false, "form": "", "deadline": "" },
+  "challenge": { "open": false, "form": "", "deadline": "", "edition": "5.0", "year": 2027 }
+}

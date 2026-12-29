@@ -1,0 +1,207 @@
+{
+ "_help": "Newest last. Leave a value as null if it is not known: the site prints 'Not recorded'.",
+ "vehicles": [
+  {
+   "id": "sea-1",
+   "name": "SEA 1.0",
+   "year": "2014",
+   "line": "The first design: a short, wide hull with three thrusters that swivel.",
+   "thrusters": 3,
+   "thrusterNote": "rotary",
+   "dof": 4,
+   "depth": 25,
+   "speed": 1,
+   "endurance": null,
+   "size": null,
+   "weight": null,
+   "carries": []
+  },
+  {
+   "id": "sea-2",
+   "name": "SEA 2.0",
+   "year": "2016–17",
+   "line": "A pointed nose and a cleaner hull. This is the vehicle that went to national and international competitions.",
+   "thrusters": 4,
+   "thrusterNote": null,
+   "dof": 4,
+   "depth": null,
+   "speed": null,
+   "endurance": "50 min",
+   "size": null,
+   "weight": null,
+   "carries": []
+  },
+  {
+   "id": "sea-3",
+   "name": "SEA 3.0",
+   "year": "2018",
+   "line": "Twice the depth of the first, with stereo cameras so it could judge distance.",
+   "thrusters": 4,
+   "thrusterNote": null,
+   "dof": 4,
+   "depth": 50,
+   "speed": 2,
+   "endurance": "1.5 h",
+   "size": null,
+   "weight": null,
+   "carries": [
+    "Stereo cameras"
+   ]
+  },
+  {
+   "id": "sea-4",
+   "name": "SEA 4.0",
+   "year": "2021",
+   "line": "Six vectored thrusters, so it can move and turn in every direction. Hydrophones listen for a sound source and a gripper hangs underneath.",
+   "thrusters": 6,
+   "thrusterNote": "vectored",
+   "dof": 6,
+   "depth": 50,
+   "speed": 2,
+   "endurance": "60 min",
+   "size": "70 × 50 × 50 cm",
+   "weight": "28 kg",
+   "carries": [
+    "2 cameras",
+    "3 hydrophones",
+    "Gripper"
+   ]
+  },
+  {
+   "id": "sea-5",
+   "name": "SEA 5.0",
+   "year": "2022",
+   "line": "Two hulls side by side: computers in one, battery in the other. The computer is cooled by a water block made in the lab.",
+   "thrusters": 4,
+   "thrusterNote": "Blue Robotics T200",
+   "dof": 6,
+   "depth": 100,
+   "speed": 4,
+   "endurance": null,
+   "size": "60 × 55 × 30 cm",
+   "weight": null,
+   "carries": [
+    "Depth camera",
+    "Hydrophones",
+    "Pressure and leak sensors",
+    "Gripper"
+   ]
+  },
+  {
+   "id": "sea-6",
+   "name": "SEA 6.0",
+   "year": "2025–26",
+   "line": "An X-shaped frame with eight thrusters: four push sideways, four push up and down. Lose one and it can still steer.",
+   "thrusters": 8,
+   "thrusterNote": "Blue Robotics T200",
+   "dof": 6,
+   "depth": null,
+   "speed": null,
+   "endurance": null,
+   "size": "55 × 67 × 22 cm",
+   "weight": "16.2 kg",
+   "carries": [
+    "Depth camera",
+    "Downward camera",
+    "Pressure sensor",
+    "Lights"
+   ],
+   "inside": {
+    "note": "Mostly from Team Triton’s technical report for AMU ROVc 4.0.",
+    "rows": [
+     [
+      "Thrusters",
+      "Eight Blue Robotics T200",
+      "Up to 6.7 kg of push each. Four in the corners at 45°, four upright in the ducts."
+     ],
+     [
+      "Autopilot",
+      "Pixhawk 4 running ArduSub",
+      "Reads the motion and pressure sensors and keeps the vehicle level."
+     ],
+     [
+      "Computer",
+      "NVIDIA Jetson",
+      "Handles both cameras and talks to the base station over the tether."
+     ],
+     [
+      "Motor control",
+      "Two 4-in-1 speed controllers",
+      "One board for each set of four thrusters."
+     ],
+     [
+      "Eyes",
+      "Intel RealSense and a Logitech webcam",
+      "One looks ahead and measures distance. The other looks down for QR codes."
+     ],
+     [
+      "Depth",
+      "Blue Robotics Bar30",
+      "A pressure sensor. Depth is held 50 times a second."
+     ],
+     [
+      "Power",
+      "8,000 mAh lithium battery",
+      "It feeds the thrusters. The computer has a supply of its own, so motor noise never reaches it."
+     ],
+     [
+      "Safety",
+      "External kill switch",
+      "It cuts the thrusters through a 130 amp relay."
+     ],
+     [
+      "Frame",
+      "White top and bottom plates",
+      "The hull is an acrylic tube with a bolted cap at each end."
+     ]
+    ]
+   }
+  }
+ ],
+ "projects": [
+  {
+   "name": "Autobase 1.0",
+   "year": 2023,
+   "text": "Finds its own path and builds a 3D map of what is around it with a stereo camera, while the team watches from a base station.",
+   "made": "ROS 2, C++, OpenCV, YOLOv8, NVIDIA Jetson",
+   "people": [
+    "Mohd Rayyan Khan",
+    "Harsh Awasthi",
+    "Tanishka Bhardwaj"
+   ],
+   "photo": "slam",
+   "alt": "A 3D map of a curved road built from depth data"
+  },
+  {
+   "name": "3D printer",
+   "year": 2023,
+   "text": "Built in the lab so that mounts, camera brackets and seals can be printed the day they are drawn.",
+   "made": "Klipper, SolidWorks, precision rails",
+   "people": [
+    "Sabih Ahemad Khan",
+    "Mohd Ayaan Zafar",
+    "Supreet Chaudhary"
+   ]
+  },
+  {
+   "name": "Acoustic localization",
+   "year": 2025
+  },
+  {
+   "name": "Object detection",
+   "year": 2026
+  },
+  {
+   "name": "Visual odometry",
+   "year": 2026
+  },
+  {
+   "name": "Vehicle localization",
+   "year": 2026
+  },
+  {
+   "name": "Robotic arm",
+   "year": 2026
+  }
+ ]
+}

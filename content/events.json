@@ -1,0 +1,257 @@
+{
+ "_help": "Newest first. kind is one of: challenge, competition, workshop, talk, club.",
+ "events": [
+  {
+   "date": "October 2026",
+   "year": 2026,
+   "kind": "club",
+   "name": "Selection test for the AMU ROVc team",
+   "text": "This year’s trainees sat a test for a place in the next challenge team.",
+   "link": "https://www.instagram.com/mts_auv_zhcet/reel/DfFeEI6NIiM/"
+  },
+  {
+   "date": "September 2026",
+   "year": 2026,
+   "kind": "club",
+   "name": "Recruitment, 2026–27",
+   "text": "Two days of interviews, then the first meeting of the new trainees on 24 September."
+  },
+  {
+   "date": "22–23 August 2026",
+   "year": 2026,
+   "kind": "workshop",
+   "name": "Fundamentals of Robotics",
+   "text": "Two days, hands on. Day one was underwater robotics and Python. Day two was electronics with Arduino, then mechanics and CAD."
+  },
+  {
+   "date": "17 August 2026",
+   "year": 2026,
+   "kind": "club",
+   "name": "Orientation",
+   "text": "An hour in the Assembly Hall for anyone curious about the club."
+  },
+  {
+   "date": "7–8 February 2026",
+   "year": 2026,
+   "kind": "challenge",
+   "name": "AMU ROVc 4.0",
+   "text": "Won by Nirma-AUV, with Triton from ZHCET second.",
+   "link": "challenge#edition-4",
+   "photo": "group26",
+   "alt": "Everyone at AMU ROVc 4.0 in front of the banner"
+  },
+  {
+   "date": "March 2025",
+   "year": 2025,
+   "kind": "competition",
+   "name": "Singapore AUV Challenge",
+   "text": "Qualified with SEA 5.0 as team IN04, fourteen members strong.",
+   "link": "https://radiancenews.com/?p=23111"
+  },
+  {
+   "date": "2025",
+   "year": 2025,
+   "kind": "workshop",
+   "name": "Robotic arm workshop",
+   "text": "Three days and over 150 students: Arduino, Fusion 360, then kinematics and servo control on a real arm.",
+   "photo": "arm",
+   "alt": "Speakers, an oscilloscope and an Arduino board at the workshop"
+  },
+  {
+   "date": "2025",
+   "year": 2025,
+   "kind": "workshop",
+   "name": "RC car workshop",
+   "text": "Over 150 people in three sessions, each building and driving a remote-controlled car.",
+   "photo": "rccar",
+   "alt": "Workshop participants in a classroom"
+  },
+  {
+   "date": "2025",
+   "year": 2025,
+   "kind": "talk",
+   "name": "International workshop at Glocal University",
+   "text": "More than 200 students and staff in Saharanpur. Talks by Prof. Saleem Anwar Khan, Atul Chaudhary of the University of Copenhagen and Mohd Hozaifa Khan of IIIT Hyderabad, then practical sessions run by the club.",
+   "photo": "glocal",
+   "alt": "Speakers and hosts on stage at Glocal University"
+  },
+  {
+   "date": "9–10 November 2024",
+   "year": 2024,
+   "kind": "challenge",
+   "name": "AMU ROVc 3.0",
+   "text": "Won by Nirma-AUV, with Uqaab from ZHCET second.",
+   "link": "challenge#edition-3",
+   "photo": "group24",
+   "alt": "Everyone at AMU ROVc 3.0"
+  },
+  {
+   "date": "2024",
+   "year": 2024,
+   "kind": "competition",
+   "name": "Techsym, IIT Madras",
+   "text": "Third place, with the awards for best innovation and best teamwork."
+  },
+  {
+   "date": "10–13 October 2024",
+   "year": 2024,
+   "kind": "workshop",
+   "name": "Deep learning workshop",
+   "text": "Beginners from across AMU trained a network that reads handwritten digits."
+  },
+  {
+   "date": "23–24 August 2024",
+   "year": 2024,
+   "kind": "workshop",
+   "name": "Python workshop",
+   "text": "First steps in Python, then NumPy, Pandas and Matplotlib."
+  },
+  {
+   "date": "2024",
+   "year": 2024,
+   "kind": "competition",
+   "name": "4th MTS Nanda Student Innovation Award",
+   "text": ""
+  },
+  {
+   "date": "2023",
+   "year": 2023,
+   "kind": "competition",
+   "name": "3rd MTS Nanda Student Innovation Award",
+   "text": ""
+  },
+  {
+   "date": "25–26 February 2023",
+   "year": 2023,
+   "kind": "challenge",
+   "name": "AMU ROVc 2.0",
+   "text": "Won by Nirma AUV. Wave Warriors from ZHCET came third.",
+   "link": "challenge#edition-2",
+   "photo": "group23",
+   "alt": "Everyone at AMU ROVc 2.0"
+  },
+  {
+   "date": "February 2023",
+   "year": 2023,
+   "kind": "talk",
+   "name": "School science fair",
+   "text": "Pupils from grades 6 to 10 showed their ideas for renewable energy. A pupil of Iqra Public School won first prize."
+  },
+  {
+   "date": "2 February 2023",
+   "year": 2023,
+   "kind": "talk",
+   "name": "Poster competition",
+   "text": "Forty-five pupils from grades 6 to 8 drew posters on warming, plastic and water."
+  },
+  {
+   "date": "September 2022",
+   "year": 2022,
+   "kind": "competition",
+   "name": "Singapore AUV Challenge",
+   "text": "The club’s second time at SAUVC, finishing in the top quarter.",
+   "photo": "sauvc22",
+   "alt": "All teams at the Singapore AUV Challenge 2022"
+  },
+  {
+   "date": "1–2 April 2022",
+   "year": 2022,
+   "kind": "challenge",
+   "name": "AMU ROVc 1.0",
+   "text": "The first national challenge. Hustlers from ZHCET and Pluz Ultraz from Bannari Amman shared first place.",
+   "link": "challenge#edition-1",
+   "photo": "rov",
+   "alt": "A vehicle at the surface of the pool"
+  },
+  {
+   "date": "13 February 2022",
+   "year": 2022,
+   "kind": "club",
+   "name": "M.A.Z.E",
+   "text": "An online fest with games and prizes."
+  },
+  {
+   "date": "20 February 2021",
+   "year": 2021,
+   "kind": "talk",
+   "name": "Advancements in marine technology",
+   "text": "A webinar, recorded live. It is in the archive.",
+   "link": "archive#y2021"
+  },
+  {
+   "date": "December 2020",
+   "year": 2020,
+   "kind": "competition",
+   "name": "Virtual Ocean Robotics Challenge",
+   "text": "Two weeks of driving a boat that only existed in simulation.",
+   "link": "handbook-computer-vorc"
+  },
+  {
+   "date": "13 November 2020",
+   "year": 2020,
+   "kind": "club",
+   "name": "A student section of the MTS",
+   "text": "The board of the Marine Technology Society voted to approve a section at ZHCET."
+  },
+  {
+   "date": "18 July 2020",
+   "year": 2020,
+   "kind": "talk",
+   "name": "Diving Deep",
+   "text": "An online workshop on designing and building underwater vehicles, with the IEEE student branch at Jamia Millia Islamia."
+  },
+  {
+   "date": "January 2019",
+   "year": 2019,
+   "kind": "competition",
+   "name": "SAVe, Chennai",
+   "text": "Fourth place at the national competition run by the National Institute of Ocean Technology.",
+   "photo": "save19",
+   "alt": "The team at the National Institute of Ocean Technology"
+  },
+  {
+   "date": "9–12 March 2018",
+   "year": 2018,
+   "kind": "competition",
+   "name": "Singapore AUV Challenge",
+   "text": "The first time abroad. The team came home with the Most Liked Vehicle award.",
+   "photo": "singaporepool",
+   "alt": "The team and a diver at the edge of the pool in Singapore"
+  },
+  {
+   "date": "2018",
+   "year": 2018,
+   "kind": "club",
+   "name": "Festival of Innovation, New Delhi",
+   "text": "Named among the ten most innovative clubs at the festival at Rashtrapati Bhavan."
+  },
+  {
+   "date": "2018",
+   "year": 2018,
+   "kind": "competition",
+   "name": "Entrepreneurs Summit, Riyadh",
+   "text": "An award for the design of the vehicle."
+  },
+  {
+   "date": "2017",
+   "year": 2017,
+   "kind": "club",
+   "name": "The club is founded",
+   "text": "Five years of work by a small group became the AUV club at ZHCET."
+  },
+  {
+   "date": "2016, 2014 and 2012",
+   "year": 2016,
+   "kind": "competition",
+   "name": "SAVe finals",
+   "text": "Passed the design review and reached the finals three times, before the club had a name."
+  },
+  {
+   "date": "July 2012",
+   "year": 2012,
+   "kind": "competition",
+   "name": "Best technical paper",
+   "text": "At the second USCEI in New Delhi."
+  }
+ ]
+}

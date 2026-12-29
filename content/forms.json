@@ -1,0 +1,68 @@
+{
+  "_help": "The questions on the registration and application forms. The website and the server both read this file, so a question changed here changes in both. type: text, email, tel, url, number, pick, chips, long, people, tick. req means it must be answered.",
+  "team": {
+    "file": "team", "send": "Register the team", "done": "Your team is registered",
+    "after": "Next, send your video and design report. The club writes to the captain and the mentor once the judges have picked the finalists.",
+    "steps": [
+      { "t": "Team", "h": "Who is entering, and who is guiding you.", "f": [
+        { "id": "team", "l": "Team name", "type": "text", "req": true, "max": 60 },
+        { "id": "college", "l": "College or university", "type": "text", "req": true, "max": 120 },
+        { "id": "city", "l": "City and state", "type": "text", "req": true, "max": 80 },
+        { "id": "mentor", "l": "Mentor’s name", "type": "text", "req": true, "max": 80, "h": "A faculty member or a master’s student." },
+        { "id": "mentorRole", "l": "The mentor is a", "type": "chips", "req": true, "o": ["Faculty member", "Master’s student"] },
+        { "id": "mentorEmail", "l": "Mentor’s email", "type": "email", "req": true, "max": 120 }
+      ] },
+      { "t": "Members", "h": "Up to six undergraduates, captain first. Nobody can be in two teams.", "f": [
+        { "id": "people", "l": "Members", "type": "people", "req": true, "max": 6 },
+        { "id": "email", "l": "Captain’s email", "type": "email", "req": true, "max": 120 },
+        { "id": "phone", "l": "Captain’s phone", "type": "tel", "req": true, "max": 20, "h": "With the country code if you are outside India." }
+      ] },
+      { "t": "Vehicle", "h": "Rough numbers are fine for now. You will be measured in Aligarh.", "f": [
+        { "id": "vehicle", "l": "Vehicle’s name", "type": "text", "max": 60, "wide": true },
+        { "id": "thrusters", "l": "Thrusters", "type": "number", "min": 1, "maxn": 20 },
+        { "id": "length", "l": "Length", "type": "number", "unit": "cm", "min": 1, "maxn": 300 },
+        { "id": "width", "l": "Width", "type": "number", "unit": "cm", "min": 1, "maxn": 300 },
+        { "id": "height", "l": "Height", "type": "number", "unit": "cm", "min": 1, "maxn": 300 },
+        { "id": "weight", "l": "Weight", "type": "number", "unit": "kg", "min": 1, "maxn": 200 },
+        { "id": "power", "l": "Power", "type": "chips", "o": ["Battery on board", "Through the tether", "Both"] },
+        { "id": "kill", "l": "Kill switch on the outside", "type": "chips", "o": ["Fitted", "Not yet"] }
+      ] },
+      { "t": "Video and report", "h": "Leave these empty if they aren’t ready. You can email them later with your entry number.", "f": [
+        { "id": "video", "l": "Link to your video", "type": "url", "max": 300, "h": "One minute at most, with 30 seconds of driving in a pool." },
+        { "id": "report", "l": "Link to your design report", "type": "url", "max": 300, "h": "Anyone with the link should be able to open it." }
+      ] },
+      { "t": "Coming to Aligarh", "h": "Food at the venue is included for registered members.", "f": [
+        { "id": "beds", "l": "Members who need a place to stay", "type": "number", "min": 0, "maxn": 6 },
+        { "id": "guests", "l": "Guests", "type": "number", "min": 0, "maxn": 20 },
+        { "id": "note", "l": "Anything we should know", "type": "long", "max": 600, "h": "Food, access, travel, a question." },
+        { "id": "rules", "l": "We have read the rulebook.", "type": "tick", "req": true }
+      ] }
+    ]
+  },
+  "member": {
+    "file": "member", "send": "Send application", "done": "Your application is in",
+    "after": "Everyone who applies is invited to the test. Dates go up on Instagram first.",
+    "steps": [
+      { "t": "You", "h": "Any branch and any year.", "f": [
+        { "id": "name", "l": "Name", "type": "text", "req": true, "max": 80 },
+        { "id": "branch", "l": "Course and branch", "type": "text", "req": true, "max": 80 },
+        { "id": "year", "l": "Year", "type": "chips", "req": true, "o": ["1st", "2nd", "3rd", "4th", "Other"] },
+        { "id": "email", "l": "Email", "type": "email", "req": true, "max": 120 },
+        { "id": "phone", "l": "Phone", "type": "tel", "req": true, "max": 20 }
+      ] },
+      { "t": "Team", "h": "Nobody expects you to know the tools yet.", "f": [
+        { "id": "first", "l": "First choice", "type": "chips", "req": true, "o": ["Computer", "Electronics", "Mechanical", "Management"] },
+        { "id": "second", "l": "Second choice", "type": "chips", "o": ["Computer", "Electronics", "Mechanical", "Management"] }
+      ] },
+      { "t": "In your words", "h": "Two or three honest sentences beat a page.", "f": [
+        { "id": "why", "l": "Why this club?", "type": "long", "req": true, "max": 800 },
+        { "id": "made", "l": "Something you have made or taken apart", "type": "long", "max": 800, "h": "Code, a circuit, a poster, a bicycle. Nothing yet is fine too." },
+        { "id": "link", "l": "A link to it", "type": "url", "max": 300 }
+      ] }
+    ]
+  },
+  "notify": {
+    "file": "notify", "send": "Tell me", "done": "Done",
+    "steps": [ { "t": "Notify", "f": [ { "id": "email", "l": "Email", "type": "email", "req": true, "max": 120 }, { "id": "about", "l": "About", "type": "chips", "req": true, "o": ["AMU ROVc", "Applications"] } ] } ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "session": "2026–27",
+  "groups": [
+    { "name": "Chairpersons", "people": [
+      ["Mohd Ayaan Zafar", "Chairperson, Management"], ["Mohd Rayyan Khan", "Chairperson, Technical"], ["Mohd Bilal", "Vice-Chairperson, Management"], ["Tanishka Bhardwaj", "Vice-Chairperson, Technical"] ] },
+    { "name": "Computer", "people": [ ["Mohammad Ayan", "Lead"], ["Priyanshi Varshney", "Deputy"] ] },
+    { "name": "Electronics", "people": [ ["Kandarp Gupta", "Lead"], ["Mohd Anas Aftab", "Deputy"] ] },
+    { "name": "Mechanical", "people": [ ["Mamoon Ataur Rahman", "Lead"], ["Adeeb Ur Rehman", "Deputy"] ] },
+    { "name": "Research and development", "people": [ ["Supreet Chaudhary", "Lead"], ["Aiama Sajad", "Deputy"], ["Divyanshi Gupta", "Deputy"] ] },
+    { "name": "Management", "people": [
+      ["Mohammad Hamza Siddiqui", "Secretary"], ["Um Kulsoom Shehroz", "Secretary"], ["Akanksha Singh", "Joint Secretary"], ["Mohd Kaif Khan", "Joint Secretary"], ["Mohd Farhan Baig", "Treasurer"], ["Fatima Amir", "Events Lead"], ["Hania Hayat", "Events Deputy"], ["Aiysha Anjum", "Sponsorship Lead"], ["Safoora Hafeez", "PR Coordinator"], ["Mohd Hamza", "PR Coordinator"] ] }
+  ],
+  "faculty": [
+    ["Dr. Saleem Anwar Khan", "Faculty Councillor", "Mechanical Engineering"],
+    ["Dr. Mohd Ayyub Khan", "Advisor", "Electronics Engineering"],
+    ["Dr. Azhar Jamil", "Advisor", "Mechanical Engineering"],
+    ["Dr. Abdullah Yousuf Usmani", "Advisor", "Mechanical Engineering"],
+    ["Dr. Muhammad Inamullah", "Advisor", "Computer Engineering"],
+    ["Dr. Mohammad Sarfaraz", "Advisor", "Electrical Engineering"],
+    ["Dr. Tauheed Mian", "Advisor", "Mechanical Engineering"]
+  ],
+  "past": [
+    { "session": "2025–26", "people": [ ["Eizad Hamdan", "Chairperson, Technical"], ["Hamza Hyeder", "Chairperson, Operations"], ["Sidra Wajeeh", "Vice-Chairperson"], ["Mohd Ayaan Zafar", "Secretary"], ["Nabiha Irfan", "Joint Secretary"], ["Tanishka Bhardwaj", "Joint Secretary"], ["Mohammad Hasan", "Treasurer"], ["Musab Ahmad Khan", "Treasurer"], ["Harsh Awasthi", "Computer Lead"], ["Tabish Shah Mohsin", "Computer Co-Lead"], ["Ammar Bari", "Electronics Lead"], ["Mohd Rayyan Khan", "Electronics Lead"], ["Sabih Ahemad Khan", "Mechanical Lead"], ["Ayra Riaz Khan", "R&D Lead"], ["Supreet Chaudhary", "R&D Co-Lead"], ["Ahmad Moosa Saad Saeed Siddiqui", "Events Lead"], ["Asna Fatimah", "PR Coordinator"] ] },
+    { "session": "2024–25", "people": [ ["Isfar Ahmad Sherwani", "Chairperson, Operations"], ["Mohammad Haadi Akhter", "Chairperson, Technical"], ["Eizad Hamdan", "Vice-Chairperson"], ["Hamza Hyeder", "Secretary"], ["Yusuf Hasan", "Computer Lead"], ["Najmus Saqib", "Electronics Lead"] ] },
+    { "session": "2022–23", "people": [ ["Ifrah Andleeb", "Chairperson"], ["Madiha Tahreem", "Vice-Chairperson"], ["Mohammad Afzal", "Vice-Chairperson"], ["Disha Singh", "Secretary"], ["Mohd Anas Khan", "Treasurer"], ["B Zahid Hussain", "Computer Lead"], ["Syed Mohammad Suhaib", "Electronics Lead"], ["Amzaar Faisal", "Mechanical Lead"] ] }
+  ],
+  "alumni": [
+    ["Abhinandan Jain", "Electronics, 2017", "MIT Media Lab"],
+    ["Sameer Hasan Khan", "Mechanical, 2017", "Politecnico di Milano"],
+    ["Rajat Sharma", "Mechanical, 2018", "Politecnico di Milano"],
+    ["Atul Chaudhary", "Mechanical, 2019", "CNR-STIIMA, then University of Copenhagen"],
+    ["Anuj Varshney", "Mechanical, 2019", "Infosys"],
+    ["Rohit Sengar", "Mechanical, 2019", "University of Windsor"],
+    ["Tezuesh Varshney", "Computer, 2020", "Samsung R&D"],
+    ["Ishan Singh", "Computer, 2020", "Amazon"],
+    ["Mohd Omama", "Computer, 2020", "IIIT Hyderabad"],
+    ["Rahul Jha", "Electronics, 2020", "DeepSource"],
+    ["Syed Jawad Akhtar", "Computer, 2020", "University of Oulu"],
+    ["Mohd Hozaifa Khan", "Computer, 2021", "IIIT Hyderabad"],
+    ["Mohammad Areeb Akhter", "Electrical, 2022", "University of Leeds"],
+    ["Faraz Omar", "Mechanical, 2022", "Concordia University"],
+    ["Hashir Sohrab", "Mechanical, 2022", "Texas A&M University"]
+  ]
+}

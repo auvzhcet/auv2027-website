@@ -1,0 +1,90 @@
+{
+  "_help": "Newest year first. kind: film, doc, poster, photo, press, site. A film has id (YouTube) or file (in assets/), or parts, a list of [id, name, length]. Dates come from the item itself; leave date empty if it is not known.",
+  "intro": "Films, rulebooks, posters, patents and old websites. The surface is today. Scroll down and you go back in time.",
+  "years": [
+    { "y": 2026, "note": "SEA 6.0 swims, and the fourth AMU ROVc fills the pool.", "items": [
+      { "kind": "photo", "date": "24 September 2026", "t": "First meeting of the 2026–27 trainees", "x": "Selected after two days of interviews at the start of the month.", "img": "trainees26", "alt": "New members seated in a lecture room", "link": "https://www.instagram.com/mts_auv_zhcet/p/Ddrowg3E9bh/", "src": "Instagram" },
+      { "kind": "photo", "date": "23 August 2026", "t": "Fundamentals of Robotics, day two", "x": "Tinkercad and CAD, after a first day of underwater robotics and Python.", "img": "workshop26b", "alt": "A member presenting at the workshop", "link": "https://www.instagram.com/mts_auv_zhcet/p/DcZUXoTk2zi/", "src": "Instagram" },
+      { "kind": "poster", "date": "22–23 August 2026", "t": "Fundamentals of Robotics", "x": "The workshop poster. ₹250 a head, two days, certificate included.", "img": "robotics26", "alt": "Poster with a crab-like robot on the sea floor" },
+      { "kind": "poster", "date": "17 August 2026", "t": "Orientation", "x": "An hour in the Assembly Hall for anyone thinking of joining.", "img": "orientation26", "alt": "Poster collage with SEA 6.0 in the pool" },
+      { "kind": "poster", "date": "February 2026", "t": "AMU ROVc 4.0, prize pool", "x": "₹50,000, given by Andromeida.", "img": "prize26", "alt": "Black poster announcing the prize pool" },
+      { "kind": "press", "date": "February 2026", "t": "Nirma’s third win in a row", "x": "Nirma University’s own report on AMU ROVc 4.0, task by task.", "link": "https://cra.nirmauni.ac.in/news/team-nirma-auv-achieves-historic-hat-trick-victory-at-amurovc-4-0/", "src": "Nirma University" },
+      { "kind": "film", "date": "January 2026", "t": "SEA 6.0 under water", "x": "Pool tests a month before AMU ROVc 4.0. No sound.", "file": "water/dive.mp4", "img": "../water/close", "alt": "SEA 6.0 on the pool floor", "len": "0:17" },
+      { "kind": "site", "date": "2026", "t": "auvzhcet.com", "x": "The main site, with the vehicles, leads and events.", "img": "site-com", "link": "https://www.auvzhcet.com/" },
+      { "kind": "site", "date": "2026", "t": "rovc.vercel.app", "x": "Home of AMU ROVc, with results of all four editions.", "img": "site-rovc", "link": "https://rovc.vercel.app/" },
+      { "kind": "site", "date": "2026", "t": "blogauv-client.vercel.app", "x": "A blog in three fields: computing, electronics, mechanics.", "img": "site-blog", "link": "https://blogauv-client.vercel.app/" }
+    ] },
+    { "y": 2025, "note": "A place at SAUVC in Singapore, and workshops for hundreds.", "items": [
+      { "kind": "doc", "date": "September 2025", "t": "AMU ROVc 4.0 rulebook", "x": "22 pages. Written for 9–10 November 2025. The event moved to February 2026 and the rules stayed.", "img": "rulebook4", "alt": "Cover of the AMU ROVc 4.0 rulebook", "pdf": "AMU-ROVc-4.0-rulebook.pdf" },
+      { "kind": "press", "date": "February 2025", "t": "AMU team qualifies for SAUVC 2025", "x": "Fourteen members and SEA 5.0, entered as team IN04.", "link": "https://radiancenews.com/?p=23111", "src": "Radiance News" },
+      { "kind": "film", "date": "5 January 2025", "t": "Support us at SAUVC 2025", "x": "The appeal that went with the application to Singapore.", "id": "j8qE0RHABhk", "len": "2:25" },
+      { "kind": "site", "date": "2025", "t": "auvzhcet.vercel.app", "x": "Built around a render of SEA 5.0.", "img": "site-vercel", "link": "https://auvzhcet.vercel.app/", "approx": true }
+    ] },
+    { "y": 2024, "note": "AMU ROVc 3.0, streamed from the poolside.", "items": [
+      { "kind": "film", "date": "9–10 November 2024", "t": "AMU ROVc 3.0, live", "x": "Three streams from the two days.", "parts": [["f_DdEsOq3pA", "Stream, part 1", "1:05:29"], ["V5QvK2V2h2c", "Stream, part 2", "20:20"], ["-aS5_zILKE8", "Stream, part 3", "6:57"]] },
+      { "kind": "film", "date": "10 November 2024", "t": "AMU ROVc 3.0, task three", "x": "The maze: the whole session, then each team’s run.", "parts": [["f4xlZF5h79Q", "The whole session", "1:31:05"], ["lecuUBnEyWo", "Nirma-AUV", "2:13"], ["HcmfGbiPXG8", "Uqaab, ZHCET", "31:16"], ["4Cil8vdXtC4", "DTU-AUV", "12:22"]] },
+      { "kind": "film", "date": "9 November 2024", "t": "AMU ROVc 3.0, task two", "x": "Finding a target in the dark.", "id": "JLBl0IkAeYE", "len": "23:29" },
+      { "kind": "press", "date": "11 November 2024", "t": "National-level competition held for ROVs", "x": "Four teams, the three winners and the judges.", "link": "https://indiaeducationdiary.in/?p=569148", "src": "India Education Diary" },
+      { "kind": "film", "date": "23 August 2024", "t": "Tutorial", "x": "Setting up Python and Jupyter, for the Python workshop.", "id": "7epSsFEJ_r8", "len": "4:25" },
+      { "kind": "doc", "date": "Granted 20 February 2024", "t": "Patent 512749", "x": "Modular autonomous underwater vehicle for algae identification and collection using particle image velocimetry. Filed 18 April 2019.", "img": "patent-algae", "alt": "Patent certificate 512749" }
+    ] },
+    { "y": 2023, "note": "Five teams at AMU ROVc 2.0, and schoolchildren on the lawn.", "items": [
+      { "kind": "press", "date": "4 March 2023", "t": "Underwater vehicle competition held", "x": "Names all five teams and their vehicles. ZHCET’s was called Titan.", "link": "https://indiaeducationdiary.in/?p=375960", "src": "India Education Diary" },
+      { "kind": "film", "date": "25–26 February 2023", "t": "AMU ROVc 2.0", "x": "The opening, both days of tasks and the full stream.", "parts": [["2Fp9DhySWnw", "Day one, tasks", "1:38:34"], ["fIqXFo8XrBQ", "Opening ceremony", "14:24"], ["SdtDeuOQUvY", "Day two, task", "6:05"], ["MXq4yD04ofg", "Day two, full stream", "5:07:03"]], "cover": "SdtDeuOQUvY" },
+      { "kind": "poster", "date": "4 February 2023", "t": "Science fair", "x": "For classes 8 to 12: clean electricity, waste water and robots.", "img": "fair23", "alt": "Cartoon poster for a school science fair" },
+      { "kind": "poster", "date": "2 February 2023", "t": "Poster making", "x": "For classes 6 to 8: plastic, water and warming.", "img": "poster23", "alt": "Poster for a school poster-making contest" },
+      { "kind": "doc", "date": "Granted 19 January 2023", "t": "Patent 418647", "x": "A low-cost autonomous underwater vehicle having five degrees of freedom and minimum of two thrusters. Filed 13 April 2019.", "img": "patent-lowcost", "alt": "Patent certificate 418647" },
+      { "kind": "site", "date": "2023", "t": "auvzhcet.netlify.app", "x": "An earlier main site: core teams, mentors, sponsors and AMU ROVc 1.0.", "img": "site-netlify", "link": "https://auvzhcet.netlify.app/", "approx": true }
+    ] },
+    { "y": 2022, "note": "The first AMU ROVc, then back to Singapore.", "items": [
+      { "kind": "photo", "date": "September 2022", "t": "Everyone at SAUVC 2022", "x": "The club’s second time in Singapore.", "img": "sauvc22", "alt": "All the teams at the Singapore AUV Challenge" },
+      { "kind": "film", "date": "September 2022", "t": "SAUVC 2022, two vehicles", "x": "A single hull and a double hull, filmed under water.", "parts": [["af2MWLhJjQw", "Single hull", "0:56"], ["l_pc_6_4zNM", "Double hull", "1:00"]] },
+      { "kind": "doc", "date": "Granted 7 September 2022", "t": "Patent 405990", "x": "A hybrid autonomous underwater vehicle system for flood relief operations. Filed 23 October 2021.", "img": "patent-flood", "alt": "Patent certificate 405990" },
+      { "kind": "film", "date": "4 July 2022", "t": "Crowdfunding for SAUVC 2022", "x": "How the trip to Singapore got paid for.", "id": "AO5dvtgKons", "len": "2:15" },
+      { "kind": "press", "date": "5 May 2022", "t": "Pluz Ultraz and Hustlers win the ROV Challenge", "x": "Joint first place, ₹20,000 each.", "link": "https://indiaeducationdiary.in/?p=266651", "src": "India Education Diary" },
+      { "kind": "press", "date": "April 2022", "t": "AMU ROVc 2022, event report", "x": "Every session of the two days, written up for IEEE.", "link": "https://events.vtools.ieee.org/m/314862", "src": "IEEE" },
+      { "kind": "poster", "date": "1–2 April 2022", "t": "AMU ROVc", "x": "The very first one, with the IEEE student branch.", "img": "poster22", "alt": "Blue poster of the first AMU ROVc" },
+      { "kind": "film", "date": "1–2 April 2022", "t": "AMU ROVc 1.0, live", "x": "Seven streams over two days.", "parts": [["QYviTAg9mMk", "Day two, presentations", "55:37"], ["JDVEdP_lxl0", "Day two", "43:56"], ["HIhpQ34pIGU", "Day two", "10:48"], ["1jQyuSxBXRA", "Day two, longest", "3:51:32"], ["UTew-LLnpig", "Day two", "2:24"], ["rSDQuUWGGhA", "Day one", "1:13:03"], ["5g6EhtKAM-4", "Day one", "5:21"]], "cover": "HIhpQ34pIGU" },
+      { "kind": "film", "date": "28 February 2022", "t": "Arduino walkthrough", "x": "An online class for beginners.", "id": "KQY4ZHz0S1w", "len": "1:13:05" },
+      { "kind": "film", "date": "11 February 2022", "t": "M.A.Z.E", "x": "Teaser for an online fest on 13 February.", "id": "J1klVtl8xTw", "len": "1:04" }
+    ] },
+    { "y": 2021, "note": "Everything moved online.", "items": [
+      { "kind": "site", "date": "March 2021", "t": "iftkhr.github.io/auv", "x": "Made a few months after the club joined the Marine Technology Society.", "img": "site-github", "link": "https://iftkhr.github.io/auv/" },
+      { "kind": "film", "date": "20 February 2021", "t": "Advancements in marine technology", "x": "A webinar, recorded live.", "id": "95OPd-082GM", "len": "1:02:56" }
+    ] },
+    { "y": 2020, "note": "A year of writing things down. The handbook comes from here.", "items": [
+      { "kind": "doc", "date": "December 2020", "t": "VORC 2020", "x": "Setting up ROS and Gazebo for a competition held in simulation.", "link": "handbook-computer-vorc" },
+      { "kind": "film", "date": "24 November 2020", "t": "VORC, phase one", "x": "The entry video for the Virtual Ocean Robotics Challenge.", "id": "S0Tsddfq03k", "len": "1:33" },
+      { "kind": "film", "date": "18 July 2020", "t": "Diving Deep", "x": "A webinar with IEEE at Jamia Millia Islamia: the whole thing, or one team at a time.", "parts": [["cCYLwPEHDxM", "The whole webinar", "1:38:28"], ["_7KV1GaTrWw", "Introduction", "15:54"], ["6t7Zmk8hEuY", "Mechanical", "19:12"], ["n-1YQusCkXU", "Electronics and computer", "21:58"], ["ATuJA9L6Zt0", "Management", "7:58"], ["6wwrW0RVwhc", "The MTS, and why join a club", "10:49"]] },
+      { "kind": "film", "date": "24 June 2020", "t": "SAUVC: the arena", "x": "The Singapore course, explained in 3D.", "id": "LMRkwVP5eEY", "len": "1:56" },
+      { "kind": "doc", "date": "May–June 2020", "t": "A COVID-19 precaution system", "x": "Mask detection by camera, meant for exam days on campus.", "link": "handbook-computer-computer-team-sauvc-mohd-hozaifa-khan-2019-20" },
+      { "kind": "doc", "date": "April–May 2020", "t": "Finding a sound source underwater", "x": "Locating a sound with two microphones, as a first step.", "link": "handbook-computer-acoustic-source-mohd-hozaifa-khan" },
+      { "kind": "doc", "date": "2020", "t": "MATE ROV report", "x": "A first-year student on circuit boards and brushless motors.", "link": "handbook-electronics-ayan-2020" },
+      { "kind": "doc", "date": "2020", "t": "ROV design notes", "x": "A waterproof hull and an arm, designed to the MATE rules.", "link": "handbook-mechanical-mantaza-2020" },
+      { "kind": "site", "date": "2020", "t": "auvdocs.readthedocs.io", "x": "All of it is now in the handbook on this site.", "img": "site-docs", "link": "https://auvdocs.readthedocs.io/en/latest/", "approx": true }
+    ] },
+    { "y": 2019, "note": "Fourth in the country at SAVe.", "items": [
+      { "kind": "film", "date": "25 November 2019", "t": "SAUVC 2020", "x": "The entry video for the next Singapore challenge.", "id": "uHWcraxNuVs", "len": "4:17" },
+      { "kind": "doc", "date": "2019–20", "t": "Building the SAUVC 2020 vehicle", "x": "The mechanical side of the vehicle in that video.", "link": "handbook-mechanical-faraz" },
+      { "kind": "doc", "date": "2019", "t": "First steps in acoustics", "x": "Notes for SAUVC 2019.", "link": "handbook-computer-syed-jawad-akhtar-2019" },
+      { "kind": "photo", "date": "March 2019", "t": "SAUVC 2019", "x": "The club wrote it up on its blog: 73 vehicles from 16 countries.", "img": "sauvc19", "alt": "All the teams at the Singapore AUV Challenge 2019", "link": "https://auvzhcet.netlify.app/blog-single", "src": "the old blog" },
+      { "kind": "photo", "date": "January 2019", "t": "SAVe at NIOT, Chennai", "x": "Fourth place at the national competition.", "img": "save19", "alt": "The team at the National Institute of Ocean Technology" }
+    ] },
+    { "y": 2018, "note": "First time abroad.", "items": [
+      { "kind": "film", "date": "19 October 2018", "t": "Welcome to our club", "x": "Teams, awards and patents, for new members.", "id": "RYHdBNcBnG8", "len": "3:53" },
+      { "kind": "poster", "date": "October 2018", "t": "Donate for Kerala", "x": "A collection camp after the floods.", "img": "kerala18", "alt": "Appeal over a photo of flooded land" },
+      { "kind": "film", "date": "8 May 2018", "t": "Singapore, the journey", "x": "The whole trip. The vehicle won best AUV in the photography contest, and a cash prize from Blue Robotics.", "id": "k0vrcBz_KsY", "len": "2:42" },
+      { "kind": "photo", "date": "March 2018", "t": "Team at SAUVC 2018", "x": "Singapore Polytechnic, 9–12 March.", "img": "sing18", "alt": "The team behind its vehicle with the flags of India and AMU" },
+      { "kind": "film", "date": "9 February 2018", "t": "SAUVC 2018", "x": "The video that got the club selected. Still its most watched.", "id": "pCG3cxiPsW0", "len": "5:14" }
+    ] },
+    { "y": 2017, "note": "The project becomes a club.", "items": [
+      { "kind": "film", "date": "October 2017", "t": "Alumni Meet 2017", "x": "A stall outside Kennedy Auditorium, a blue tub and a crowd of old boys.", "parts": [["X2M6nyZdoqg", "Teaser", "1:03"], ["fKKQDfIofVY", "The meet", "1:14"]] },
+      { "kind": "film", "date": "9 October 2017", "t": "Our club intro", "x": "The first video the club ever put out.", "id": "n0JB9pO5NYk", "len": "2:13" },
+      { "kind": "photo", "date": "2017", "t": "Design review at NIOT", "x": "Teams outside the National Institute of Ocean Technology, Chennai.", "img": "cdr17", "alt": "A large group on the steps of NIOT" }
+    ] },
+    { "y": 2012, "note": "A handful of students and Dr. Saleem Anwar Khan.", "items": [
+      { "kind": "photo", "date": "2012", "t": "The first design review", "x": "Before the club had a name.", "img": "cdr12", "alt": "A large group on the steps of NIOT in 2012" }
+    ] }
+  ],
+  "missing": { "t": "Still down there somewhere", "x": "These have not turned up yet. If you have one, send it and it goes in with your name.", "list": ["Rulebooks of AMU ROVc 1.0, 2.0 and 3.0", "auvzhcet.in, the website named in the club’s videos from 2018 to 2020", "amurov.co.in, the competition site named in the 4.0 rulebook", "Anything from 2013 to 2016"] }
+}

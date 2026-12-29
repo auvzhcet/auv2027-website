@@ -1,0 +1,464 @@
+{
+ "intro": "A national competition for underwater robots, run by the club in the university pool since 2022. Undergraduate teams build a vehicle, bring it to Aligarh and drive it through the course.",
+ "facts": [
+  [
+   "Who",
+   "Undergraduate students, up to six in a team, with a faculty or master’s student as mentor"
+  ],
+  [
+   "Fee",
+   "₹5,000 a team"
+  ],
+  [
+   "Stay",
+   "₹1,000 a person. Food at the venue is included for registered members"
+  ],
+  [
+   "Prizes",
+   "₹25,000, ₹15,000 and ₹10,000"
+  ],
+  [
+   "Where",
+   "Yusuff Ali Aquatics and Sports Complex, Aligarh Muslim University"
+  ]
+ ],
+ "factsNote": "Fees, prizes and rules are from edition 4.0. Edition 5.0 may change them.",
+ "steps": [
+  [
+   "Register",
+   "Give your team, your college and your mentor."
+  ],
+  [
+   "Send a video",
+   "One minute at most, with at least 30 seconds of your vehicle being driven in a pool."
+  ],
+  [
+   "Send a design report",
+   "Size, weight, power, buoyancy, drawings, sensors, software and what it cost."
+  ],
+  [
+   "Get shortlisted",
+   "The judges pick finalists from the video and the report."
+  ],
+  [
+   "Compete in Aligarh",
+   "Two days: a presentation, an inspection, three tasks and a race."
+  ]
+ ],
+ "limits": [
+  [
+   "Weight",
+   "35 kg at most. Under 20 kg scores highest"
+  ],
+  [
+   "Size",
+   "Under 75 × 65 × 60 cm scores highest"
+  ],
+  [
+   "Tether",
+   "About 50 m"
+  ],
+  [
+   "Kill switch",
+   "Required, on the outside of the vehicle"
+  ],
+  [
+   "Power",
+   "Fused. Certified lithium batteries are allowed"
+  ]
+ ],
+ "scoring": [
+  {
+   "id": "talk",
+   "name": "Presentation",
+   "max": 50,
+   "items": [
+    {
+     "t": "Content",
+     "p": 15,
+     "k": "range"
+    },
+    {
+     "t": "Clarity",
+     "p": 10,
+     "k": "range"
+    },
+    {
+     "t": "Communication",
+     "p": 10,
+     "k": "range"
+    },
+    {
+     "t": "Creativity",
+     "p": 10,
+     "k": "range"
+    },
+    {
+     "t": "Answers to questions",
+     "p": 5,
+     "k": "range"
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "name": "Inspection",
+   "max": 140,
+   "items": [
+    {
+     "t": "Size",
+     "k": "pick",
+     "o": [
+      [
+       "Under 75 × 65 × 60 cm",
+       20
+      ],
+      [
+       "Under 100 × 75 × 69.9 cm",
+       10
+      ],
+      [
+       "Larger",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "Weight",
+     "k": "pick",
+     "o": [
+      [
+       "Under 20 kg",
+       20
+      ],
+      [
+       "20 to 28 kg",
+       10
+      ],
+      [
+       "28 to 35 kg",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "Your own design, not a bought vehicle",
+     "p": 10,
+     "k": "tick"
+    },
+    {
+     "t": "Parts you made yourselves",
+     "p": 20,
+     "k": "tick"
+    },
+    {
+     "t": "Uses ROS",
+     "p": 10,
+     "k": "tick"
+    },
+    {
+     "t": "Kill switch works",
+     "p": 50,
+     "k": "tick"
+    },
+    {
+     "t": "Rights itself when rolled over",
+     "p": 10,
+     "k": "tick"
+    }
+   ]
+  },
+  {
+   "id": "gate",
+   "name": "Gate and endurance",
+   "max": 100,
+   "items": [
+    {
+     "t": "Through the gate in 30 seconds",
+     "p": 50,
+     "k": "tick"
+    },
+    {
+     "t": "Seconds late",
+     "p": -1,
+     "k": "count",
+     "of": 0
+    },
+    {
+     "t": "Touches",
+     "p": -8,
+     "k": "count",
+     "of": 0
+    },
+    {
+     "t": "Stays under for two minutes",
+     "p": 50,
+     "k": "tick"
+    },
+    {
+     "t": "Times it surfaced",
+     "p": -4,
+     "k": "count",
+     "of": 3
+    }
+   ]
+  },
+  {
+   "id": "zigzag",
+   "name": "Night zigzag",
+   "max": 140,
+   "items": [
+    {
+     "t": "Through your gates in five minutes",
+     "p": 100,
+     "k": "tick"
+    },
+    {
+     "t": "Minutes late",
+     "p": -15,
+     "k": "count",
+     "of": 0
+    },
+    {
+     "t": "Touches",
+     "p": -8,
+     "k": "count",
+     "of": 0
+    },
+    {
+     "t": "Gate colours shown on screen",
+     "p": 10,
+     "k": "count",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "pickup",
+   "name": "Pickup",
+   "max": 150,
+   "items": [
+    {
+     "t": "QR codes read at the start",
+     "p": 10,
+     "k": "count",
+     "n": 5
+    },
+    {
+     "t": "QR code read at the station",
+     "p": 20,
+     "k": "tick"
+    },
+    {
+     "t": "Weight picked up",
+     "p": 20,
+     "k": "tick"
+    },
+    {
+     "t": "Reached the right drop zone",
+     "p": 10,
+     "k": "tick"
+    },
+    {
+     "t": "Weight dropped in the zone",
+     "p": 50,
+     "k": "tick"
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "n": "4.0",
+   "date": "7–8 February 2026",
+   "with": "IEEE Robotics and Automation Society, AMU",
+   "podium": [
+    [
+     "Nirma-AUV",
+     "Nirma University"
+    ],
+    [
+     "Triton",
+     "ZHCET, AMU"
+    ],
+    [
+     "Nira",
+     "IIITDM Kancheepuram"
+    ]
+   ],
+   "text": "Eight teams made the final round, among them DTU, Nirma, Bannari Amman, IIITDM Kancheepuram and ZHCET. The first year with QR codes to follow, a weight to carry and a race.",
+   "photos": [
+    [
+     "cheque26",
+     "The winning team with their cheque on stage"
+    ],
+    [
+     "group26",
+     "Everyone at AMU ROVc 4.0 in front of the banner"
+    ],
+    [
+     "night",
+     "Teams by the pool at night with their vehicles"
+    ],
+    [
+     "triton26",
+     "Team Triton with their certificate"
+    ]
+   ]
+  },
+  {
+   "n": "3.0",
+   "date": "9–10 November 2024",
+   "with": "IEEE Student Branch, AMU",
+   "podium": [
+    [
+     "Nirma-AUV",
+     "Nirma University"
+    ],
+    [
+     "Uqaab",
+     "ZHCET, AMU"
+    ],
+    [
+     "DTU-AUV",
+     "Delhi Technological University"
+    ]
+   ],
+   "text": "Four teams took on a gate, a target in the dark and a maze. Judged by engineers from Andromeida and Addverb.",
+   "photos": [
+    [
+     "nirma24",
+     "Team Nirma-AUV with their trophy"
+    ],
+    [
+     "stage24",
+     "The closing ceremony by the pool"
+    ],
+    [
+     "group24",
+     "Everyone at AMU ROVc 3.0"
+    ]
+   ]
+  },
+  {
+   "n": "2.0",
+   "date": "25–26 February 2023",
+   "with": "IEEE Student Branch, AMU",
+   "podium": [
+    [
+     "Nirma AUV",
+     "Nirma University"
+    ],
+    [
+     "Evaders",
+     "Bannari Amman Institute of Technology"
+    ],
+    [
+     "Wave Warriors",
+     "ZHCET, AMU"
+    ]
+   ],
+   "text": "Five teams, from DTU, Nirma, Bannari Amman, Sri Sairam and ZHCET. A maze, a vision test and a depth test.",
+   "photos": [
+    [
+     "group23",
+     "Everyone at AMU ROVc 2.0"
+    ]
+   ]
+  },
+  {
+   "n": "1.0",
+   "date": "1–2 April 2022",
+   "with": "IEEE Student Branch, AMU",
+   "podium": [
+    [
+     "Hustlers",
+     "ZHCET, AMU"
+    ],
+    [
+     "Pluz Ultraz",
+     "Bannari Amman Institute of Technology"
+    ],
+    [
+     "BIT-MAL-ROV",
+     "Bannari Amman Institute of Technology"
+    ]
+   ],
+   "text": "The first one. Five teams, from DTU, Nirma, Bannari Amman (two) and ZHCET.",
+   "photos": [
+    [
+     "rov",
+     "A vehicle at the surface of the pool"
+    ],
+    [
+     "launch",
+     "A team lowering its vehicle into the water"
+    ],
+    [
+     "hustlers",
+     "Team Hustlers by the pool"
+    ],
+    [
+     "nirma",
+     "Team Nirma working at the poolside"
+    ],
+    [
+     "winner22",
+     "Team Hustlers receiving first prize"
+    ],
+    [
+     "strachey",
+     "The teams outside Strachey Hall"
+    ]
+   ],
+   "places": [
+    "1st, shared",
+    "1st, shared",
+    "2nd"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Who can take part?",
+   "Anyone on an undergraduate programme who is interested in underwater robots."
+  ],
+  [
+   "Can the vehicle run on its own lithium-ion batteries?",
+   "Yes."
+  ],
+  [
+   "Do we need computer vision to find the target?",
+   "No. A camera fixed to the vehicle and a monitor at the other end of the tether is enough."
+  ],
+  [
+   "Can we attach and detach a net during the run?",
+   "Yes."
+  ],
+  [
+   "Does a gripper or hook count towards the size limit?",
+   "No, as long as it comes off and is used only in the pickup task."
+  ],
+  [
+   "Can one student be in two teams?",
+   "No."
+  ],
+  [
+   "Can we bring guests?",
+   "Yes. In edition 4.0 it was ₹1,000 a guest, or ₹2,000 with a place to stay."
+  ]
+ ],
+ "partners": [
+  "Andromeida",
+  "AMU Old Boys Association, Qatar",
+  "IEEE AMU",
+  "IMS",
+  "Scoop",
+  "Barista",
+  "Hicks",
+  "Burger n’ Wings",
+  "Engineering and Environmental Solutions"
+ ],
+ "_updatesHelp": "News for teams, newest first: {\"date\": \"12 January 2027\", \"text\": \"...\"}. The list shows on the challenge page as soon as there is something in it.",
+ "updates": []
+}

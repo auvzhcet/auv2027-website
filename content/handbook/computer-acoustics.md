@@ -1,0 +1,5 @@
+The acoustics subsystem is used for performing various tasks in Singapore AUV Challenge and Robosub competitions with underwater pingers and hydrophones.
+
+To know more about the work done, checkout our student reports:
+
+- [Initial Acoustics implementation - SAUVC - Syed Jawad Akhtar - 2019](handbook-computer-syed-jawad-akhtar-2019)

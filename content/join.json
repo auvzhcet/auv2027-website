@@ -1,0 +1,16 @@
+{
+  "who": "Open to every B.Tech, B.E. and Diploma branch, in any year.",
+  "steps": [
+    ["Apply", "Tell us which team you want, what you have made so far and why you want in."],
+    ["Do a task", "A small practical task for the team you picked: code, a drawing or a circuit."],
+    ["Talk to us", "A face-to-face chat with the leads about your task."]
+  ],
+  "teams": [
+    { "name": "Computer", "text": "Make the vehicle see, decide and hold its course. Computer vision, mapping, simulation and control.", "tools": "Python, C++, ROS, OpenCV, Gazebo", "read": [["computer-readme", "What the team does"], ["computer-computer-vision", "Computer vision"], ["computer-ros-engineer", "ROS"], ["computer-acoustics", "Acoustics"]] },
+    { "name": "Electronics", "text": "Power, sensors and thruster control. Design the boards and the battery system, and keep the water out of both.", "tools": "PCB design, Arduino, Raspberry Pi, sensors", "read": [["electronics-readme", "What the team does"], ["electronics-bms-engineer", "Battery management"]] },
+    { "name": "Mechanical", "text": "Design the hull and frame, simulate them, then cut, seal and assemble the real thing.", "tools": "SolidWorks, ANSYS, 3D printing, the workshop", "read": [["mechanical-readme", "What the team does"], ["mechanical-fabrication-engineer", "Fabrication"], ["mechanical-simulation-engineer", "Simulation"], ["mechanical-prop-engineer", "Propulsion"]] },
+    { "name": "Management", "text": "Run the challenge, the workshops and the sponsors. Nothing gets to the pool without this team.", "tools": "Events, sponsorship, design, social media, accounts", "read": [["marketing-readme", "What the team does"], ["marketing-event-manager", "Events"], ["marketing-sponsorship", "Sponsorship"], ["marketing-treasurer", "Accounts"]] }
+  ],
+  "supporters": [["Aligarh Muslim University", "Our university"], ["AMU Old Boys Association", "Alumni patron"], ["Designing Printing Innovation", "Print"], ["KTM", "Technical support"], ["Shiva Group", "Manufacturing"], ["Triumph", "Hardware"]],
+  "earlier": ["Blue Robotics", "MathWorks", "SolidWorks", "National Instruments", "Oceanrobotix", "Open-Silicon"]
+}

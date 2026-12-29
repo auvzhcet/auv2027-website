@@ -1,0 +1,351 @@
+[
+  {
+    "team": "Start here",
+    "guides": [
+      {
+        "slug": "index",
+        "title": "How to write for the handbook",
+        "by": "",
+        "when": "",
+        "source": "index.md"
+      },
+      {
+        "slug": "code-of-conduct",
+        "title": "Code of conduct",
+        "by": "",
+        "when": "",
+        "source": "Development/code_of_conduct.md"
+      },
+      {
+        "slug": "contributing",
+        "title": "Contributing",
+        "by": "",
+        "when": "",
+        "source": "Development/CONTRIBUTING.md"
+      },
+      {
+        "slug": "creating-a-repository-guide",
+        "title": "Git, step by step",
+        "by": "",
+        "when": "",
+        "source": "Development/Creating_a_Repository_guide.md"
+      }
+    ],
+    "reports": []
+  },
+  {
+    "team": "Computer",
+    "guides": [
+      {
+        "slug": "computer-readme",
+        "title": "What the team does",
+        "by": "",
+        "when": "",
+        "source": "computer/README.md"
+      },
+      {
+        "slug": "computer-acoustics",
+        "title": "Acoustics",
+        "by": "",
+        "when": "",
+        "source": "computer/Acoustics.md"
+      },
+      {
+        "slug": "computer-computer-vision",
+        "title": "Computer vision",
+        "by": "",
+        "when": "",
+        "source": "computer/computer_vision.md"
+      },
+      {
+        "slug": "computer-simulation-engineer",
+        "title": "Simulation",
+        "by": "",
+        "when": "",
+        "source": "computer/simulation_Engineer.md"
+      },
+      {
+        "slug": "computer-ros-engineer",
+        "title": "ROS and Gazebo",
+        "by": "",
+        "when": "",
+        "source": "computer/ROS_Engineer.md"
+      }
+    ],
+    "reports": [
+      {
+        "slug": "computer-acoustic-source-mohd-hozaifa-khan",
+        "title": "Finding a sound source underwater",
+        "by": "Mohd Hozaifa Khan",
+        "when": "15 April - 13 May 2020",
+        "source": "computer/student_Reports/Acoustic-Source_Mohd-Hozaifa-Khan.md"
+      },
+      {
+        "slug": "computer-syed-jawad-akhtar-2019",
+        "title": "First steps in acoustics, SAUVC 2019",
+        "by": "Syed Jawad Akhtar",
+        "when": "",
+        "source": "computer/student_Reports/syed_jawad_akhtar_2019.md"
+      },
+      {
+        "slug": "computer-tamkeen-2019-20",
+        "title": "An underwater simulator",
+        "by": "Tamkeen Fatima",
+        "when": "",
+        "source": "computer/student_Reports/Tamkeen_2019-20.md"
+      },
+      {
+        "slug": "computer-yash-pranshi-saloni-2020",
+        "title": "Git, ROS and vision: a starter’s report",
+        "by": "Yash Agarwal, Pranshi Jindal, Saloni Gupta",
+        "when": "",
+        "source": "computer/student_Reports/yash_pranshi_saloni_2020.md"
+      },
+      {
+        "slug": "computer-vorc",
+        "title": "VORC 2020, a virtual competition",
+        "by": "The computer team",
+        "when": "1st Dec - 15th Dec 2020",
+        "source": "computer/student_Reports/vorc.md"
+      },
+      {
+        "slug": "computer-computer-team-sauvc-mohd-hozaifa-khan-2019-20",
+        "title": "A COVID-19 precaution system for ZHCET",
+        "by": "Mohd Hozaifa Khan",
+        "when": "15 May - 09 June 2020",
+        "source": "computer/student_Reports/Computer-Team_SAUVC_Mohd-Hozaifa-Khan_2019-20.md"
+      }
+    ]
+  },
+  {
+    "team": "Electronics",
+    "guides": [
+      {
+        "slug": "electronics-readme",
+        "title": "What the team does",
+        "by": "",
+        "when": "",
+        "source": "electronics/README.md"
+      },
+      {
+        "slug": "electronics-bms-engineer",
+        "title": "Battery management",
+        "by": "",
+        "when": "",
+        "source": "electronics/bms_Engineer.md"
+      }
+    ],
+    "reports": [
+      {
+        "slug": "electronics-areeb-farogh-2019-20",
+        "title": "Summer internship: circuits and boards",
+        "by": "Mohammad Areeb Akhter, Farogh Alam",
+        "when": "",
+        "source": "electronics/student_Reports/areeb_farogh_2019_20.md"
+      },
+      {
+        "slug": "electronics-nidhi-yusra-2019-20",
+        "title": "Summer internship: software and hardware",
+        "by": "Nidhi Chawla & Yusra Amir",
+        "when": "",
+        "source": "electronics/student_Reports/nidhi_yusra_2019_20.md"
+      },
+      {
+        "slug": "electronics-ayan-2020",
+        "title": "MATE ROV report",
+        "by": "Mohd Ayan",
+        "when": "",
+        "source": "electronics/student_Reports/ayan_2020.md"
+      }
+    ]
+  },
+  {
+    "team": "Mechanical",
+    "guides": [
+      {
+        "slug": "mechanical-readme",
+        "title": "What the team does",
+        "by": "",
+        "when": "",
+        "source": "mechanical/README.md"
+      },
+      {
+        "slug": "mechanical-fabrication-engineer",
+        "title": "Fabrication",
+        "by": "Shubham Singh",
+        "when": "",
+        "source": "mechanical/fabrication_Engineer.md"
+      },
+      {
+        "slug": "mechanical-simulation-engineer",
+        "title": "Simulation",
+        "by": "Shubham Singh",
+        "when": "",
+        "source": "mechanical/simulation_Engineer.md"
+      },
+      {
+        "slug": "mechanical-prop-engineer",
+        "title": "Propulsion",
+        "by": "Shubham Singh",
+        "when": "",
+        "source": "mechanical/prop_Engineer.md"
+      },
+      {
+        "slug": "mechanical-torpedo-engineer",
+        "title": "Torpedoes",
+        "by": "Shubham Singh",
+        "when": "",
+        "source": "mechanical/torpedo_Engineer.md"
+      }
+    ],
+    "reports": [
+      {
+        "slug": "mechanical-yogesh-2019-20",
+        "title": "Designing and making an ROV",
+        "by": "Yogesh Upadhyay, Mantaza Mudassir, Mohd. Saad, Samad, Saifuddin Ansari",
+        "when": "",
+        "source": "mechanical/student_Reports/yogesh_2019-20.md"
+      },
+      {
+        "slug": "mechanical-mantaza-2020",
+        "title": "ROV design notes",
+        "by": "Mantaza Mudassir",
+        "when": "",
+        "source": "mechanical/student_Reports/mantaza_2020.md"
+      },
+      {
+        "slug": "mechanical-saad",
+        "title": "Fabrication and gripper tasks",
+        "by": "Mohammad Saad",
+        "when": "",
+        "source": "mechanical/student_Reports/saad.md"
+      },
+      {
+        "slug": "mechanical-faraz",
+        "title": "Building the SAUVC 2020 vehicle",
+        "by": "Faraz Omar",
+        "when": "",
+        "source": "mechanical/student_Reports/faraz.md"
+      },
+      {
+        "slug": "mechanical-hashir",
+        "title": "Learning SolidWorks",
+        "by": "Hashir Sohrab",
+        "when": "",
+        "source": "mechanical/student_Reports/hashir.md"
+      }
+    ]
+  },
+  {
+    "team": "Management",
+    "guides": [
+      {
+        "slug": "marketing-readme",
+        "title": "What the team does",
+        "by": "",
+        "when": "",
+        "source": "marketing/README.md"
+      },
+      {
+        "slug": "marketing-event-manager",
+        "title": "Events",
+        "by": "Syed Jawad Akhtar",
+        "when": "",
+        "source": "marketing/event_Manager.md"
+      },
+      {
+        "slug": "marketing-workshop-coordinator",
+        "title": "Workshops",
+        "by": "Syed Jawad Akhtar",
+        "when": "",
+        "source": "marketing/workshop_Coordinator.md"
+      },
+      {
+        "slug": "marketing-sponsorship",
+        "title": "Sponsorship",
+        "by": "Syed Jawad Akhtar",
+        "when": "",
+        "source": "marketing/sponsorship.md"
+      },
+      {
+        "slug": "marketing-corp-fund",
+        "title": "Company funding",
+        "by": "Syed Jawad Akhtar",
+        "when": "",
+        "source": "marketing/corp_Fund.md"
+      },
+      {
+        "slug": "marketing-offline-fund",
+        "title": "Local funding",
+        "by": "Syed Jawad Akhtar",
+        "when": "",
+        "source": "marketing/offline_Fund.md"
+      },
+      {
+        "slug": "marketing-online-cf",
+        "title": "Online crowdfunding",
+        "by": "Syed Jawad Akhtar",
+        "when": "",
+        "source": "marketing/online_CF.md"
+      },
+      {
+        "slug": "marketing-offline-cf",
+        "title": "Crowdfunding in person",
+        "by": "Syed Jawad Akhtar",
+        "when": "",
+        "source": "marketing/offline_CF.md"
+      },
+      {
+        "slug": "marketing-treasurer",
+        "title": "Accounts",
+        "by": "Syed Jawad Akhtar",
+        "when": "",
+        "source": "marketing/treasurer.md"
+      },
+      {
+        "slug": "marketing-alumni-relations",
+        "title": "Alumni",
+        "by": "Syed Jawad Akhtar",
+        "when": "",
+        "source": "marketing/alumni_relations.md"
+      },
+      {
+        "slug": "marketing-social-media-manager",
+        "title": "Social media",
+        "by": "",
+        "when": "",
+        "source": "marketing/Social_Media_Manager.md"
+      },
+      {
+        "slug": "marketing-creative-coordinator",
+        "title": "Design",
+        "by": "Syed Jawad Akhtar",
+        "when": "",
+        "source": "marketing/creative_Coordinator.md"
+      },
+      {
+        "slug": "marketing-media-manager",
+        "title": "Photo and video",
+        "by": "Syed Jawad Akhtar",
+        "when": "",
+        "source": "marketing/media_Manager.md"
+      }
+    ],
+    "reports": [
+      {
+        "slug": "marketing-sabeela-2019-20",
+        "title": "Social media, 2019–20",
+        "by": "Sabeela Fatima",
+        "when": "",
+        "source": "marketing/student_Reports/sabeela_2019_20.md"
+      },
+      {
+        "slug": "marketing-aditi-2019-20",
+        "title": "Growing the page, 2019–20",
+        "by": "Aditi Jaiswal",
+        "when": "",
+        "source": "marketing/student_Reports/aditi_2019_20.md"
+      }
+    ]
+  }
+]

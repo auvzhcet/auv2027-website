@@ -1,0 +1,103 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/(assets|fonts)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/desk",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/leadership",
+      "destination": "/team",
+      "permanent": true
+    },
+    {
+      "source": "/projects",
+      "destination": "/vehicles",
+      "permanent": true
+    },
+    {
+      "source": "/workshops/:x*",
+      "destination": "/events",
+      "permanent": true
+    },
+    {
+      "source": "/workshops",
+      "destination": "/events",
+      "permanent": true
+    },
+    {
+      "source": "/recruitment",
+      "destination": "/join",
+      "permanent": true
+    },
+    {
+      "source": "/benefactors",
+      "destination": "/join",
+      "permanent": true
+    },
+    {
+      "source": "/rulebook",
+      "destination": "/assets/AMU-ROVc-4.0-rulebook.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/registration",
+      "destination": "/register",
+      "permanent": false
+    },
+    {
+      "source": "/gallery",
+      "destination": "/archive",
+      "permanent": false
+    }
+  ],
+  "git": {
+    "deploymentEnabled": false
+  },
+  "framework": null,
+  "functions": {
+    "api/*.js": {
+      "includeFiles": "content/*.json",
+      "maxDuration": 20
+    }
+  }
+}
