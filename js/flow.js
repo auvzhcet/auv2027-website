@@ -42,6 +42,7 @@ void main(){ivec2 i=ivec2(gl_FragCoord.xy),m=ivec2(N)-1;vec4 c=texelFetch(q,i,0)
  // hits: water running at something solid
  float W=0.,lead=0.;for(int y=-2;y<=2;y++)for(int a=-2;a<=2;a++){if(a==0&&y==0)continue;vec2 bw=texelFetch(bd,clamp(i+ivec2(a,y),ivec2(0),m),0).rg;float st=max(bw.g,smoothstep(.03,.07,bw.r-b.r-c.r));float to=max(0.,dot(v,normalize(vec2(a,y))));W+=st*to*.16;if(bw.g<.5&&texelFetch(q,clamp(i+ivec2(a,y),ivec2(0),m),0).r<.003)lead+=to*.11;}
  float wet=c.r>.002?1.:0.,src=smoothstep(1.8,8.,-dv)*smoothstep(.015,.05,c.r)+.30*smoothstep(.5,2.6,lead)*smoothstep(.004,.02,c.r)+.30*smoothstep(6.,16.,abs(rot))*smoothstep(.5,2.,sp)+.60*smoothstep(.3,1.8,W);
+ {float strain=length(vel(i+ivec2(1,0))-vel(i-ivec2(1,0)))+length(vel(i+ivec2(0,1))-vel(i-ivec2(0,1)));D*=exp(-dt*min(strain/(2.*dx),14.)*.22);} // torn water gives up its old pattern sooner
  float f=F.r*exp(-dt*mix(.55,.46,wet))+src*dt*6.;f=min(f,1.15)*(1.-b.g);
  float hit=max(F.b*exp(-dt*5.),W*wet);oF=vec4(f,max(wet,F.g*exp(-dt*.115)),hit,c.r>.002?0.:F.a+dt);oD=D;}`;
 // what the picture needs: the level of the surface, carried a little into dry and solid cells so its edge is smooth

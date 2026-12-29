@@ -24,6 +24,7 @@ if len(sys.argv)<3:
     k=(idx>.5); _,lab=cv2.distanceTransformWithLabels((~k).astype(np.uint8),cv2.DIST_L2,5,labelType=cv2.DIST_LABEL_PIXEL); ys,xs=np.where(k); look=np.zeros(lab.max()+1,np.float32); look[lab[ys,xs]]=z[ys,xs]; zf=look[lab]
     mw,mh=1920,1080; rs=lambda a,m:cv2.resize(a,(mw,mh),interpolation=m); hit=np.load(D+'hit.npy'); hv=cv2.resize((hit>0).astype(np.float32),(mw,mh),interpolation=cv2.INTER_LINEAR); bad=hit<=0; _,lab=cv2.distanceTransformWithLabels(bad.astype(np.uint8),cv2.DIST_L2,5,labelType=cv2.DIST_LABEL_PIXEL); ys,xs=np.where(~bad); look=np.zeros(lab.max()+1,np.float32); look[lab[ys,xs]]=hit[ys,xs]; hf=cv2.resize(cv2.GaussianBlur(look[lab],(0,0),1.5),(mw,mh))
     M=np.stack([rs(hull,cv2.INTER_AREA),np.clip((rs(zf,cv2.INTER_LINEAR if W<=mw else cv2.INTER_AREA)+1.35)/1.2,0,1),np.where(hv>.5,np.clip(hf/8,.012,1),0)],-1)
+    yy,xx=np.mgrid[0:mh,0:mw]; M[...,1]=np.where((((xx/mw-.5566)/.050)**2+((yy/mh-.455)/.090)**2<1)&(M[...,0]>.01),1,M[...,1])   # nothing gets wet behind the camera window
     M[...,1]=np.where(M[...,0]>.01,M[...,1],0); Image.fromarray((M*255).round().astype(np.uint8)).save(out+'beach-map.webp',lossless=True,method=6)
     def grp(f):
         C=load(f); a=np.clip(group(C,'Denoising Albedo'),0,1); n=group(C,'Denoising Normal'); r={k:denoise(group(C,'Combined_'+k)+(1.05*group(C,'Combined_sea') if k=='own' else 0),a,n) for k in N}; return r
