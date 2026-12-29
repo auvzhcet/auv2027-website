@@ -1,4 +1,4 @@
-import sys, time, os, json; sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
+import sys, time, os, json; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import sea6; from sea6 import *
 from model import SCREWS
 N=100
@@ -41,8 +41,15 @@ def pose(G,f):
                 if o.hide_render!=hide: o.hide_render=hide
     for o in SCREWS: o.hide_render=hide
 RIG={}
+# a deep blue glow behind the vehicle, black at the edges of the picture. Seen by the camera only, so it draws the dark parts without lighting them
+def backdrop(sc):
+    N=mats.Net.__new__(mats.Net); t=sc.world.node_tree; n=t.nodes; l=t.links; bg=n['Background']; out=[x for x in n if x.type=='OUTPUT_WORLD'][0]
+    tc=n.new('ShaderNodeTexCoord'); mp=n.new('ShaderNodeMapping'); mp.inputs['Location'].default_value=(-.5*1.9,-.5*2.0,0); mp.inputs['Scale'].default_value=(1.9,2.0,0); l.new(tc.outputs['Window'],mp.inputs[0])
+    ln=n.new('ShaderNodeVectorMath'); ln.operation='LENGTH'; l.new(mp.outputs[0],ln.inputs[0]); rp=n.new('ShaderNodeValToRGB'); l.new(ln.outputs['Value'],rp.inputs[0]); e=rp.color_ramp; e.interpolation='EASE'
+    e.elements[0].position=0; e.elements[0].color=(.0105,.042,.125,1); e.elements[1].position=1.; e.elements[1].color=(0,0,0,1); k=e.elements.new(.45); k.color=(.0042,.0175,.056,1)
+    b2=n.new('ShaderNodeBackground'); l.new(rp.outputs[0],b2.inputs[0]); lp=n.new('ShaderNodeLightPath'); mx=n.new('ShaderNodeMixShader'); l.new(lp.outputs['Is Camera Ray'],mx.inputs[0]); l.new(bg.outputs[0],mx.inputs[1]); l.new(b2.outputs[0],mx.inputs[2]); l.new(mx.outputs[0],out.inputs[0])
 def build(w,h,spp,thr=.04):
-    G,M=make(0.); sc=engine(spp,thr,w,h,clamp=5); sc.view_settings.exposure=0
+    G,M=make(1.); sc=engine(spp,thr,w,h,clamp=5); sc.view_settings.exposure=0; sc.cycles.denoising_prefilter='ACCURATE'; backdrop(sc)
     X=M.X; X['frost']=mats.surface('FROST',(.55,.68,.80),.35); X['hdpe'].node_tree.nodes['Principled BSDF'].inputs['Subsurface Weight'].default_value=0
     for n in X['gl'].node_tree.nodes:
         if n.type=='FRESNEL': n.inputs[0].default_value=1.62
@@ -50,7 +57,12 @@ def build(w,h,spp,thr=.04):
     for k in OFF: G[k]['p0']=tuple(G[k].location)
     camera(-31,23,29,(0,0,0),86,11,26)
     def L(n,*a,e1=0,**k): light(n,*a,**k); RIG[n]=(k['power'],e1)
-    L('f_top',(-3,5,13),(0,0,0),11,3.2,power=1150,color=(1,1,1)); L('f_back',(-15,9,6),(0,0,0),1.8,16,power=3600,color=(.80,.89,1)); L('f_left',(-5,-17,3),(0,0,0),1.6,10,power=720,color=(1,.98,.95)); L('f_right',(16,7,4),(0,0,0),1.6,11,power=1500,color=(.86,.93,1)); L('f_front',(13,-13,1),(0,0,0),7,4,power=230,color=(.84,.91,1))
+    # a bright white key from the upper left, hard blue rims from behind on both sides, a long strip for the highlights and a little fill
+    L('f_top',(-2,4,13),(0,0,0),10,2.2,power=620,color=(1,.99,.97)); L('f_key',(3,-15,9),(0,0,0),3.2,6,power=560,color=(1,.97,.93))
+    L('f_back',(-15,9,6),(0,0,0),1.8,16,power=3800,color=(.42,.66,1)); L('f_back2',(-9,15,3),(0,0,0),2,14,power=2300,color=(.30,.56,1))
+    L('f_left',(-7,-16,2),(0,0,0),1.2,12,power=620,color=(.70,.84,1)); L('f_right',(16,7,4),(0,0,0),1.2,13,power=1700,color=(.62,.80,1)); L('f_front',(14,-10,0),(0,0,0),8,5,power=240,color=(.86,.92,1)); L('f_low',(4,-6,-12),(0,0,0),9,3,power=420,color=(.22,.46,1))
+    bpy.data.materials['LAMP'].node_tree.nodes['Emission'].inputs[1].default_value=26
+    l=bpy.data.lights.new('in','AREA'); l.energy=22; l.color=(.30,.55,1); l.size=.9; l.shape='RECTANGLE'; l.size_y=.3; o=bpy.data.objects.new('in',l); sc.collection.objects.link(o); o.location=(.3,0,.60); o.visible_camera=False; RIG['in']=(22,0)
     C=bpy.data.collections.new('core'); [C.objects.link(o) for o in kids(G['tray']) if o.type in('MESH','CURVE','FONT')]
     def E(n,*a,e1=0,**k): o=light(n,*a,power=0,**k); o.light_linking.receiver_collection=C; o.light_linking.blocker_collection=C; RIG[n]=(e1*.35,e1)
     E('e_top',(.6,3.4,5.5),(0,0,.1),4,1.0,color=(1,.98,.95),spread=70,e1=125); E('e_back',(-4.5,5,1.8),(0,0,.1),.8,6,color=(.72,.84,1),e1=460); E('e_left',(-7,-2.2,1.6),(0,0,.1),.5,4,color=(1,.96,.90),e1=150); E('e_low',(6,-5,1.0),(.5,0,.1),.8,3,color=(.7,.82,1),e1=80); E('e_near',(-1,-7,-1.2),(0,0,-.2),5,1.2,color=(.80,.88,1),e1=60)

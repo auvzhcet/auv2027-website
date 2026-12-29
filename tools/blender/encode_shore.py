@@ -31,7 +31,7 @@ if len(sys.argv)<3:
     def atlas(L,box,tw,th,cap,name,q):
         A=np.zeros((th*3,tw*3,3),np.uint8); S={}; g=np.random.default_rng(5)
         for i,k in enumerate(N):
-            x=L[k]; h,w=x.shape[:2]; x=x[round(box[1]*h):round(box[3]*h),round(box[0]*w):round(box[2]*w)]; s=float(np.clip(np.percentile(x.max(2),99.95)*1.1,.002,cap.get(k,3.))); S[k]=round(s,5)
+            x=L[k]; h,w=x.shape[:2]; x=x[round(box[1]*h):round(box[3]*h),round(box[0]*w):round(box[2]*w)]; x=cv2.GaussianBlur(x,(0,0),sigmaX=x.shape[1]/200,sigmaY=x.shape[1]/64) if name=='beach-mirror' else x; s=float(np.clip(np.percentile(x.max(2),99.95)*1.1,.002,cap.get(k,3.))); S[k]=round(s,5)
             y=np.clip(cv2.resize(x,(tw,th),interpolation=cv2.INTER_AREA)/s,0,1)**(1/2.2)*255; A[i//3*th:(i//3+1)*th,i%3*tw:(i%3+1)*tw]=np.clip(y+g.random(y.shape)*.9-.45,0,255).round()
         Image.fromarray(A).save(out+name+'.webp',quality=q,method=6); return S
     J['box']=[.17,.30,.81,.96]; J['mirror']=atlas(grp(D+('mirror.exr' if os.path.exists(D+'mirror.exr') else 't_mirror2.exr')),J['box'],1024,round(1024*.66/.64*9/16),{'own':5.},'beach-mirror',86); J['light']=atlas(grp(D+('light.exr' if os.path.exists(D+'light.exr') else 't_light.exr')),[0,0,1,1],640,360,{'own':3.},'beach-light',84)

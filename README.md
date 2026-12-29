@@ -133,8 +133,8 @@ WZ=-.90 python shore.py mirror 1600 96 beach/mirror.exr    # the reflection
 python hits.py && python encode_shore.py beach/hero.exr
 python bed.py && python encode_bed.py                      # the ground for the water: run it again whenever ground.py changes
 
-python film.py labels 960 1 && python film.py fr 1920 14 && python encode_film.py fr
-python film.py big 3840 44 66,99,0                         # the pictures for the rests
+python film.py labels 960 1 && python film.py fr 1920 16 && python encode_film.py fr
+python film.py big 3840 32 66,99                         # the pictures for the rests
 ```
 
 `ground.py` holds the sand: its slope, drifts, hollows and footprints. The shape of the vehicle follows the team's CAD screenshots and photos, by eye. The lettering on the parts is drawn, not copied from the makers.
